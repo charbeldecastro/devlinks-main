@@ -31,6 +31,14 @@ Esse projeto foi desenvolvido com as seguintes tecnologias:
 - Git e Github
 - Figma
 
+## 🚀 Minha Jornada no DevLinks
+
+Participar deste curso na [Rocketseat](https://app.rocketseat.com.br) foi uma experiência muito enriquecedora. Ao longo das aulas, tive a chance de aprender novas tecnologias como HTML, CSS, JavaScript e GitHub, e percebi que minha compreensão sobre esses temas foi evoluindo constantemente.
+
+Houve momentos em que me senti um pouco confuso, mas, ao assistir as aulas mais de uma vez, consegui absorver melhor os conceitos e colocar as mãos na massa. Essa repetição me ajudou a consolidar o que estava aprendendo e, ao final, a sensação de evolução foi incrível.
+
+O projeto foi desafiador e, ao mesmo tempo, inspirador. Ele me motivou a continuar explorando mais sobre o desenvolvimento web e a perceber que, mesmo quando o caminho parece difícil, a persistência vale a pena. O aprendizado foi sensacional, e estou empolgado para aplicar tudo que absorvi neste curso!
+
 ## 💻 Projeto
 
 O DevLinks é um agregador de links para usar como cartão de visitas online.
